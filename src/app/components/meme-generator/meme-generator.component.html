@@ -1,0 +1,24 @@
+<div class="w-full flex flex-col md:flex-row  items-center justify-around py-4 gap-4">
+    <app-meme-viewer #child [imageUrl]="imageUrl" [topText]="topText" [bottomText]="bottomText"></app-meme-viewer>
+
+    <div class="flex flex-col w-full p-4 gap-4 bg-white rounded-lg">
+        <h1 class="text-3x1 font-medium">Créer un Meme</h1>
+        <mat-form-field>
+            <mat-label>Image url</mat-label>
+            <input matInput [(ngModel)]="imageUrl">
+        </mat-form-field>
+       <mat-form-field>
+            <mat-label>Image url</mat-label>
+            <input matInput [(ngModel)]="topText">
+        </mat-form-field>
+        <mat-form-field>
+            <mat-label>Image url</mat-label>
+            <input matInput [(ngModel)]="bottomText">
+        </mat-form-field>
+        <div class="flex flex-row gap-2">
+            <button mat-raised-button (click)="signalerAjout()">Creer</button>
+            <button mat-raised-button [disabled]="false" color="primary" (click)="saveMemo()">Creer</button>
+        </div>
+        
+    </div>
+</div>
